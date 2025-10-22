@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trello Clone</title>
+
+    <!-- *** STYLE LINKS *** -->
+    <link rel="stylesheet" href="stryles/styles.css">
+
+    <!-- *** FONT LINKS *** -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- *** JAVASCRIPT LINKS *** -->
+    <script src="js/createCasesFuction.js" defer></script>
+    <script src="js/createListTask.js" defer></script>
+    <script src="js/openMenuWalpapers.js" defer></script>
+    <script src="js/modificationTask.js" defer></script>
+
+</head>
+<body>
+
+     <!-- ***** STRUCTURE HEADER **************************************************************************************** -->
+
+    <div class="structure">
+        <header class="lexend_Font">
+            
+            <div class="log_Home">
+                <img src="manage/images/trello-log.png"logo">
+                <p>Trello</p>
+            </div>
+
+            <div class="search_Bar">
+                <input class="lexend_Font" type="search" id="barra_Busqueda" placeholder="Buscar">
+                <input class="lexend_Font" type="button" value="Crear">
+            </div>
+
+            <div class="pfp_Block">
+                <div>PF</div>
+            </div>
+        
+        </header>
+    
+
+        <!-- ***** STRUCTURE TABLE **************************************************************************************** -->
+
+        <div class="table_Structure lexend_Font">
+
+            <!-- *** HEAD BAR OF THE TABLE *** -->
+            <div class="head_Bar">
+                <div class="title_Block">
+                    <h4 id="title_Table">Mi tablero de Trello</h4>
+                </div>
+
+                <div class="tools_Menu">
+                    <p class="tools_List">···</p>
+                    <div class="tools_List_Options">
+
+                        <div class="head_Menu">
+                            <span id="title_List_Options">Menú</span>
+                            <div class="quit_Menu_Button">X</div>
+                        </div>
+                        <hr>
+
+                        <div class="options">
+                            
+                                <div class="structure_Option" id="background_Type">
+                                    <div class="log_Walpaper_Options" id="log_Walpapers"></div>
+                                    <p>Cambiar fondo</p>
+                                </div>
+                                
+                                <div class="option_Wallpaper" id="wallpaperImage">
+                                    <img src="manage/images/wallpaperFotos.png" alt="">
+                                    Fotos
+                                </div>
+                                <div class="option_Wallpaper" id="wallpaperColor">
+                                    <img src="manage/images/wallpaperColorImage.png" alt="">
+                                    Color
+                                </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ***** TABLE MANAGE ZONE ********************************************************************************** -->
+
+            <div class="tables_Manager lexend_Font">
+
+                <!-- *** INITIAL CASE LIST *** -->
+                <div class="case_List" id="case_List">
+                    <div class="head_Bar_Case">
+                        <p class="title_Case_List">Hoy</p>
+
+                        <div class="options_List">
+                            <div class="options">➡⬅</div>
+                            <div class="options">...</div>
+                        </div>
+                    </div>
+
+
+                    <div class="list" id="list_Zone">
+                        <div class="task">
+                            <input type="checkbox" name="" id="tarea1">
+                            <label for="tarea1">Tarea 1</label>
+                        </div>
+
+                        <div class="task">
+                            <input type="checkbox" name="" id="tarea2">
+                            <label for="tarea2">Tarea 2</label>
+                        </div>
+                    </div>
+
+                    <div class="footer_Case">
+                        <div class="new_Target"> &plus; Añade una targeta </div>
+                    </div>
+                </div>
+
+                <!-- *** CASE GENERATOR *** -->
+                <div class="case_Generator" id="case_Generator">
+                    &plus; Añade otra lista
+                </div>
+            </div>
+
+
+        </div>
+    
+    </div>
+    
+</body>
+</html>

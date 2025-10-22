@@ -1,0 +1,928 @@
+body {
+    background-color: #1f1f21;
+    margin: 0%;
+    padding: 0%;
+
+    ::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+.structure {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+/**************************************** HEADER CODE ***************************************/
+
+header {
+    width: 100%;
+    height: 5vh;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    color: #abacb0;
+
+    .log_Home {
+        width: 85px;
+        height: 35px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+        font-size: 12px;
+
+        border-radius: 3px;
+
+        margin-left: 1%;
+
+        img {
+            height: 20px;
+            max-height: 50px;
+            margin-left: 1%;
+        }
+    }
+
+    .log_Home:hover {
+        background-color: #abacb028;
+        cursor: pointer;
+    }
+
+    .search_Bar {
+        width: 45%;
+        height: 25px;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="%23abacb0" viewBox="0 0 24 24"><path d="M10 2a8 8 0 105.29 14.29l4.7 4.7 1.41-1.41-4.7-4.7A8 8 0 0010 2zm0 2a6 6 0 110 12A6 6 0 0110 4z"/></svg>');
+        background-repeat: no-repeat;
+        background-size: 16px;
+        background-position: 8px center;
+    }
+
+    .pfp_Block {
+        margin-right: 1%;
+    }
+
+}
+
+/**************************************** SERCH BAR CODE ***************************************/
+
+
+header .search_Bar input[type="search"] {
+    width: 90%;
+    height: 100%;
+
+    outline: none;
+    border: 1px solid #abacb07e;
+    background-color: transparent;
+    color: #abacb0;
+
+    font-weight: 300;
+    font-size: 10px;
+
+    padding: 5px 10px 5px 28px;
+    border-radius: 3px;
+}
+
+header .search_Bar input[type="search"]::placeholder {
+    color: #abacb0;
+    opacity: 1;
+}
+
+header .search_Bar input[type="search"]:hover {
+    background-color: #abacb00e;
+}
+
+header .search_Bar input[type="search"]:focus {
+    box-shadow: rgba(85, 86, 87, 0.144) 0px 2px 4px 0px, rgba(86, 86, 87, 0.199) 0px 2px 16px 0px;
+}
+
+header .search_Bar input[type="button"] {
+    height: 100%;
+
+    border: none;
+    border-radius: 3px;
+
+    font-size: 11px;
+
+    background-color: #669ef2;
+    color: #1f1f21;
+
+    cursor: pointer;
+}
+
+/**************************************** TABLE STRUCTURE CODE ***************************************/
+
+
+.table_Structure {
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(to bottom right, #54428a, #9c5083);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: white;
+
+    .head_Bar {
+        width: 100%;
+        height: 58px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+
+        background: rgba(0, 0, 0, 0.393);
+    }
+
+    .head_Bar .title_Block {
+        width: 10%;
+        height: 30px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        margin-left: 2%;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+
+    .head_Bar .title_Block:hover {
+        background-color: #abacb04d;
+    }
+
+    .head_Bar .tools_Menu {
+        width: 20px;
+        height: 30px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        margin-right: 2%;
+        font-size: 20px;
+    }
+
+    .head_Bar .tools_Menu .tools_List {
+        width: 30px;
+        height: auto;
+        min-height: 45px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding-left: 3px;
+
+        border-radius: 3px;
+        cursor: pointer;
+
+        letter-spacing: 3px;
+    }
+
+    .head_Bar .tools_Menu .tools_List:hover {
+        background-color: #abacb04d;
+    }
+
+    /**************************************** MAIN TOOLS MENU CODE ***************************************/
+
+
+    .head_Bar .tools_Menu .tools_List_Options {
+        width: 350px;
+        min-height: 400px;
+        height: auto;
+
+        position: absolute;
+        top: 58px;
+        right: 38px;
+
+        display: none;
+        flex-direction: column;
+        align-items: center;
+
+        border-radius: 10px;
+        font-weight: 400;
+        font-size: 15px;
+
+        box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+        background-color: #2a2b2e;
+        color: #abacb0;
+
+        opacity: 0;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .head_Menu {
+        width: 100%;
+        height: 50px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 0 20px;
+        box-sizing: border-box;
+
+        margin-bottom: -5px;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .head_Menu span {
+        flex: 1;
+        text-align: center;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .head_Menu .quit_Menu_Button {
+        width: 25px;
+        height: 25px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        border-radius: 3px;
+
+        cursor: pointer;
+
+        transition: background-color 0.1s ease;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .head_Menu .quit_Menu_Button:hover {
+        background-color: #abacb027;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .options {
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+        /*** XXXXXXXX ***/
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+
+    .head_Bar .tools_Menu .tools_List_Options .structure_Option {
+        width: 90%;
+        height: 30px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: center;
+        gap: 10px;
+        padding-left: 10px;
+
+        font-weight: 300;
+        font-size: 14px;
+
+        border-radius: 5px;
+
+        cursor: pointer;
+        transition: background-color 0.1s ease;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .structure_Option:hover {
+        background-color: #abacb027;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .structure_Option .log_Walpaper_Options {
+        width: 21px;
+        height: 64%;
+
+        background: linear-gradient(to bottom right, #54428a, #9c5083);
+        border-radius: 4px;
+    }
+
+    hr {
+        width: 90%;
+        border: 0.1px solid #404041;
+    }
+
+    /**************************************** WALLPAPER MENU CODE ***************************************/
+
+    .head_Bar .tools_Menu .tools_List_Options .options .option_Wallpaper {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        font-weight: 300;
+
+        cursor: pointer;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .options .option_Wallpaper img {
+        height: 90px;
+        border-radius: 10px;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .options .option_Wallpaper img:hover {
+        opacity: 0.9;
+    }
+
+
+    /**************************************** TABLE MANAGE CODE ***************************************/
+
+    .head_Bar .tools_Menu .tools_List_Options .options .structure_Tarjets_Walpaper {
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        margin-bottom: 10px;
+    }
+
+    .head_Bar .tools_Menu .tools_List_Options .options .structure_Tarjets_Walpaper .principal_Tarjes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+
+    .head_Bar .tools_Menu .tools_List_Options .options .structure_Tarjets_Walpaper .principal_Tarjes .optionW {
+        width: 150px;
+        height: 75px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: start;
+        padding-left: 5px;
+        padding-bottom: 5px;
+
+        font-weight: 300;
+        border-radius: 10px;
+
+        background: linear-gradient(to bottom right, #e6f0ff, #dbe9ff);
+
+        cursor: pointer;
+    }
+
+    /**************************************** TASK EDIT TABLE ***************************************/
+
+    .task_Edit_screen {
+        width: 100vw;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: rgba(0, 0, 0, 0.6);
+
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        z-index: 1000;
+    }
+
+    .fuctional_task_Edit_Table {
+        width: 1000px;
+        min-width: 300px;
+        height: 320px;
+        min-height: 200px;
+
+        margin-top: 2.5%;
+
+        background-color: #252629;
+        color: #fff;
+
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .fuctional_task_Edit_Table .header_Edit_Task_Table {
+        width: 100%;
+        height: 60px;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: end;
+
+        border-bottom: 1px rgb(98, 98, 98) solid;
+    }
+
+    .fuctional_task_Edit_Table .header_Edit_Task_Table input[type="button"] {
+        width: 30px;
+        height: 30px;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        font-size: 18px;
+        margin-right: 10px;
+
+        cursor: pointer;
+
+        color: #cdced1;
+        border: none;
+        border-radius: 15px;
+        background: transparent;
+
+        transition: background-color 0.2s ease;
+    }
+
+    .fuctional_task_Edit_Table .header_Edit_Task_Table input[type="button"]:hover {
+        background-color: #8282824e;
+    }
+
+    .fuctional_task_Edit_Table .central_Structure {
+        width: 100%;
+        height: 23vh;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        margin-top: 10px;
+    }
+
+    .fuctional_task_Edit_Table .central_Structure .principal_Function {
+        width: 100%;
+        height: 8vh;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .fuctional_task_Edit_Table .central_Structure .principal_Function input[type="text"] {
+
+        width: 70%;
+        height: 38px;
+
+        font-size: 25px;
+        padding-left: 10px;
+
+        color: #b3b4b7;
+        background-color: transparent;
+
+        border-radius: 4px;
+        border: 2px solid transparent;
+    }
+
+    .fuctional_task_Edit_Table .central_Structure .principal_Function input[type="text"]:focus {
+        outline: none;
+        border: 2px solid #669ef2;
+        background-color: transparent;
+    }
+
+    .fuctional_task_Edit_Table .central_Structure .principal_Function input[type="checkbox"] {
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+
+        width: 20px;
+        height: 20px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-left: 10px;
+
+
+        background-color: transparent;
+        border: 2px solid #828282a7;
+        border-radius: 15px;
+
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+    }
+
+    .fuctional_task_Edit_Table .central_Structure .principal_Function input[type="checkbox"]:checked {
+        background-color: #b2de71;
+        border: 2px solid #b2de71;
+    }
+
+    .fuctional_task_Edit_Table .central_Structure .principal_Function input[type="checkbox"]:checked::after {
+        content: "✔";
+        color: #252629;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /**************************************** TABLE MANAGE CODE ***************************************/
+
+
+    .tables_Manager {
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: row;
+        align-items: start;
+        gap: 25px;
+        flex-wrap: nowrap;
+        overflow-x: scroll;
+        overflow-y: hidden;
+
+
+        padding: 20px;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+        /* scroll suave */
+
+
+
+
+        /**************************************** CASE GENERATOR CODE ***************************************/
+
+
+        .case_Generator {
+            width: 220px;
+            height: auto;
+            flex-shrink: 0;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            align-items: start;
+            gap: 10px;
+            padding: 15px;
+
+            font-size: small;
+            font-weight: 400;
+
+            border-radius: 10px;
+            background-color: #d5d6da5d;
+            cursor: pointer;
+
+            box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+        }
+
+        .case_Generator:hover {
+            background-color: #d5d6da54;
+        }
+
+        .case_Generator .estructure_buttons {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .case_Generator #newListTitle {
+            width: 97%;
+            height: 30px;
+
+            background-color: #252629;
+            color: #96999e;
+            border: 2px #669ef2 solid;
+            border-radius: 4px;
+        }
+
+        .case_Generator #addListBtn {
+            width: 100px;
+            height: 35px;
+
+            background-color: #669ef2;
+            color: #1f1f21;
+            font-size: 15px;
+            cursor: pointer;
+
+            border: none;
+            border-radius: 4px;
+
+            transition: background-color 0.1s ease;
+        }
+
+        .case_Generator #addListBtn:hover {
+            background-color: #92beff;
+        }
+
+        .case_Generator #deleteFuctionBtn {
+            width: 30px;
+            height: 30px;
+
+            background-color: transparent;
+            color: #96999e;
+            border: none;
+            border-radius: 4px;
+            font-size: 18px;
+
+            cursor: pointer;
+
+            transition: background-color 0.1s ease;
+        }
+
+        .case_Generator #deleteFuctionBtn:hover {
+            background-color: #abacb027;
+        }
+
+        /**************************************** CASE LIST CODE ***************************************/
+
+        .case_List {
+            width: 220px;
+            height: auto;
+            flex-shrink: 0;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2px;
+
+            font-size: small;
+            font-weight: 400;
+
+            border-radius: 10px;
+            background-color: #000000;
+            cursor: pointer;
+
+            box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+
+            padding: 10px;
+        }
+
+        .case_List.dragging {
+            opacity: 0.5;
+        }
+
+        .case_List .head_Bar_Case {
+            width: 100%;
+            height: 30px;
+
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+
+            margin-bottom: 5px;
+        }
+
+        .case_List .head_Bar_Case .title_Case_List {
+            width: 70%;
+            height: 30px;
+
+            font-weight: 500;
+
+            display: flex;
+            align-items: center;
+        }
+
+
+        .case_List .head_Bar_Case .options_List {
+            width: 25%;
+            height: 30px;
+
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .case_List .head_Bar_Case .options_List .options {
+            padding: 4px;
+            height: 20px;
+            font-size: 15px;
+
+            border-radius: 5px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .case_List .head_Bar_Case .options_List .options:hover {
+            background-color: #abacb052;
+        }
+
+        /**************************************** LIST CODE ***************************************/
+
+        .list {
+            width: 100%;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+
+            margin-bottom: 5px;
+        }
+
+        .list .task {
+            width: 100%;
+            height: 35px;
+
+            display: flex;
+            justify-content: start;
+            align-items: center;
+
+            border: 2px solid transparent;
+            border-radius: 8px;
+            cursor: pointer;
+
+            background-color: #272727;
+        }
+
+        .list .task:hover {
+            border: 2px solid white;
+        }
+
+        .list .task label {
+            height: 100%;
+            width: 90%;
+
+            display: flex;
+            justify-content: start;
+            align-items: center;
+
+            color: #d8dadf;
+            cursor: pointer;
+
+            margin-left: -18px;
+
+            transition: transform 0.3s ease;
+        }
+
+        .list .task:hover label {
+            transform: translateX(20px);
+        }
+
+        .list .task input[type="checkbox"] {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+
+            width: 20px;
+            height: 20px;
+
+            border: 2px solid transparent;
+            border-radius: 50%;
+            cursor: pointer;
+
+            transition: border 0.1s ease;
+        }
+
+        .list .task input[type="checkbox"]:hover {
+            border: 2px solid #d8dadf;
+        }
+
+        .list .task input[type="checkbox"]:checked {
+            background-color: #b2de71;
+            border: none;
+
+        }
+
+        .list .task input[type="checkbox"]:checked~label {
+            margin-left: 0;
+            transform: translateX(0px);
+        }
+
+        .list .task input[type="checkbox"]:checked::after {
+            content: "✔";
+            color: black;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /**************************************** FOOTER CASE CODE ***************************************/
+
+        .footer_Case {
+            width: 100%;
+            min-height: 30px;
+            height: auto;
+
+            border-radius: 8px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            gap: 5px;
+
+            color: #abacb0;
+        }
+
+        .footer_Case .new_Target {
+            margin-left: 10px;
+        }
+
+        .footer_Case:hover {
+            background-color: #5555559c;
+        }
+
+        .footer_Case.no-hover:hover {
+            background-color: transparent;
+        }
+
+        .footer_Case .newTaskTitle {
+            width: 97%;
+            height: 30px;
+            background-color: #252629;
+            color: #96999e;
+            border: 2px #669ef2 solid;
+            border-radius: 4px;
+        }
+
+        .footer_Case .addTaskBtn {
+            width: 100px;
+            height: 35px;
+            background-color: #669ef2;
+            color: #1f1f21;
+            font-size: 15px;
+            cursor: pointer;
+            border: none;
+            border-radius: 4px;
+            transition: background-color 0.1s ease;
+        }
+
+        .footer_Case .addTaskBtn:hover {
+            background-color: #92beff;
+        }
+
+        .footer_Case .deleteTaskBtn {
+            width: 30px;
+            height: 30px;
+            background-color: transparent;
+            color: #96999e;
+            border: none;
+            border-radius: 4px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.1s ease;
+        }
+
+        .footer_Case .deleteTaskBtn:hover {
+            background-color: #abacb027;
+        }
+
+        .footer_Case .estructure_buttons {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+    }
+
+}
+
+/**************************************** HORIZONTAL SCROLL BAR CODE ***************************************/
+
+.tables_Manager::-webkit-scrollbar {
+    height: 12px;
+}
+
+.tables_Manager::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.tables_Manager::-webkit-scrollbar-thumb {
+    background: #828282;
+    border-radius: 6px;
+}
+
+.tables_Manager::-webkit-scrollbar-thumb:hover {
+    background: #888;
+}
+
+.tables_Manager {
+    scrollbar-color: #666 transparent;
+    scrollbar-width: thin;
+}
+
+/**************************************** FONT CODE ***************************************/
+
+.lexend_Font {
+    font-family: "Lexend", sans-serif;
+    font-style: normal;
+}
